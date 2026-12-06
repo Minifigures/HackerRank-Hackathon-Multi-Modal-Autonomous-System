@@ -8,3 +8,7 @@ __pycache__/
 .cache/
 .DS_Store
 node_modules/
+
+# keys / certs (security sweep)
+*.pem
+*.key
