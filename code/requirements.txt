@@ -3,7 +3,7 @@ pydantic>=2.7
 pillow>=10.0
 numpy>=1.26
 # Providers (only the one you use is required at runtime)
-anthropic>=0.40
+anthropic>=2.16.0
 google-genai>=0.3
 # Evaluation
 pandas>=2.0
