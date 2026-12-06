@@ -1,5 +1,5 @@
 # Core
-pydantic>=2.7
+pydantic>=2.14.4
 pillow>=10.0
 numpy>=1.26
 # Providers (only the one you use is required at runtime)
